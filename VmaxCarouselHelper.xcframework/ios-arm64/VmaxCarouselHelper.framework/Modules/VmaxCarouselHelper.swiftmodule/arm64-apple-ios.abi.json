@@ -916,9 +916,94 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "indicatorSpacing",
+            "printedName": "indicatorSpacing",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18VmaxCarouselHelper0aB23IndicatorResourceConfigC16indicatorSpacing14CoreFoundation7CGFloatVvp",
+            "mangledName": "$s18VmaxCarouselHelper0aB23IndicatorResourceConfigC16indicatorSpacing12CoreGraphics7CGFloatVvp",
+            "moduleName": "VmaxCarouselHelper",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18VmaxCarouselHelper0aB23IndicatorResourceConfigC16indicatorSpacing14CoreFoundation7CGFloatVvg",
+                "mangledName": "$s18VmaxCarouselHelper0aB23IndicatorResourceConfigC16indicatorSpacing12CoreGraphics7CGFloatVvg",
+                "moduleName": "VmaxCarouselHelper",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18VmaxCarouselHelper0aB23IndicatorResourceConfigC16indicatorSpacing14CoreFoundation7CGFloatVvs",
+                "mangledName": "$s18VmaxCarouselHelper0aB23IndicatorResourceConfigC16indicatorSpacing12CoreGraphics7CGFloatVvs",
+                "moduleName": "VmaxCarouselHelper",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18VmaxCarouselHelper0aB23IndicatorResourceConfigC16indicatorSpacing14CoreFoundation7CGFloatVvM",
+                "mangledName": "$s18VmaxCarouselHelper0aB23IndicatorResourceConfigC16indicatorSpacing12CoreGraphics7CGFloatVvM",
+                "moduleName": "VmaxCarouselHelper",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(indicatorUnfocusedImage:indicatorFocusedImage:)",
+            "printedName": "init(indicatorUnfocusedImage:indicatorFocusedImage:indicatorSpacing:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -955,11 +1040,18 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:18VmaxCarouselHelper0aB23IndicatorResourceConfigC23indicatorUnfocusedImage0g7FocusedI0ACSo7UIImageCSg_AHtcfc",
-            "mangledName": "$s18VmaxCarouselHelper0aB23IndicatorResourceConfigC23indicatorUnfocusedImage0g7FocusedI0ACSo7UIImageCSg_AHtcfc",
+            "usr": "s:18VmaxCarouselHelper0aB23IndicatorResourceConfigC23indicatorUnfocusedImage0g7FocusedI00G7SpacingACSo7UIImageCSg_AI14CoreFoundation7CGFloatVtcfc",
+            "mangledName": "$s18VmaxCarouselHelper0aB23IndicatorResourceConfigC23indicatorUnfocusedImage0g7FocusedI00G7SpacingACSo7UIImageCSg_AI12CoreGraphics7CGFloatVtcfc",
             "moduleName": "VmaxCarouselHelper",
             "declAttributes": [
               "AccessControl",
@@ -3730,6 +3822,7 @@
         "moduleName": "VmaxCarouselHelper",
         "declAttributes": [
           "AccessControl",
+          "RawDocComment",
           "ObjC"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
@@ -4215,18 +4308,18 @@
       "value": "250"
     },
     {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarouselConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4300,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/UICollectionViewFlowLayout\/CustomCenterFlowLayout.swift",
       "kind": "FloatLiteral",
       "offset": 216,
       "length": 4,
       "value": "10.0"
-    },
-    {
-      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/Private\/CarouselAdSpace.swift",
-      "kind": "BooleanLiteral",
-      "offset": 266,
-      "length": 5,
-      "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/Private\/CarouselAdSpace.swift",
@@ -4238,14 +4331,21 @@
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/Private\/CarouselAdSpace.swift",
       "kind": "BooleanLiteral",
-      "offset": 390,
+      "offset": 358,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/Private\/CarouselAdSpace.swift",
       "kind": "BooleanLiteral",
-      "offset": 432,
+      "offset": 436,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/Private\/CarouselAdSpace.swift",
+      "kind": "BooleanLiteral",
+      "offset": 478,
       "length": 5,
       "value": "false"
     },
@@ -4357,119 +4457,126 @@
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "BooleanLiteral",
-      "offset": 651,
+      "offset": 718,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "BooleanLiteral",
-      "offset": 805,
+      "offset": 872,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 846,
+      "offset": 913,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 887,
+      "offset": 954,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 972,
+      "offset": 1039,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1013,
+      "offset": 1080,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "FloatLiteral",
-      "offset": 1063,
+      "offset": 1130,
       "length": 4,
       "value": "10.0"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1313,
+      "offset": 1380,
       "length": 3,
       "value": "250"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1326,
+      "offset": 1393,
       "length": 3,
       "value": "250"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1450,
+      "offset": 1517,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1491,
+      "offset": 1558,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1589,
+      "offset": 1656,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1697,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1667,
+      "offset": 1779,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "StringLiteral",
-      "offset": 1999,
+      "offset": 2111,
       "length": 15,
       "value": "\"Error: \""
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "StringLiteral",
-      "offset": 2013,
+      "offset": 2125,
       "length": 10,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "FloatLiteral",
-      "offset": 17850,
+      "offset": 18211,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-carousel\/VmaxCarouselHelper\/VmaxCarouselHelper\/Source\/VmaxAdsCarousel.swift",
       "kind": "FloatLiteral",
-      "offset": 18418,
+      "offset": 18779,
       "length": 3,
       "value": "0.0"
     },

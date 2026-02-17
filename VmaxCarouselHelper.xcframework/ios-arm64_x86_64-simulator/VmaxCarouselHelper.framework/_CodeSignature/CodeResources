@@ -6,11 +6,11 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		d4J3IZ6dl2jYrKCgwzRoA/Hg2uc=
+		XXTPnuMRqxRPag+ZZNkX5iTFTiA=
 		</data>
 		<key>Headers/VmaxCarouselHelper-Swift.h</key>
 		<data>
-		z5WipefmR0tyfXBcObT0zOyYxLk=
+		on5afJl4zkbJUYavxGBH1TpyE5g=
 		</data>
 		<key>Headers/VmaxCarouselHelper.h</key>
 		<data>
@@ -18,47 +18,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		4H4/1bwf1CDDrwhFkCkXopIG16w=
+		tqzZkf+UIozfauVDpkHCKvf/4U8=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		/DYIp3fpnbArClUHIXAnwkBj8KY=
+		tlqHnjsFeNWV0NINv/dKnvCnY4Y=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		FJjsbXGjs60mB0yvCABuStU9gBc=
+		hOmylUYkXMKt2IbUnxDk4AJI574=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		2n/QTVSG/uD+p04sbpRrJMIKNI8=
+		5gym5dE61LTCxWlc/sxw04/siGo=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		FJjsbXGjs60mB0yvCABuStU9gBc=
+		hOmylUYkXMKt2IbUnxDk4AJI574=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		11KHVz7/sA+L/I934LCNN4VlmEw=
+		Llr3nQCKFfpGO2tApAi0TVUBc4U=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		/DYIp3fpnbArClUHIXAnwkBj8KY=
+		tlqHnjsFeNWV0NINv/dKnvCnY4Y=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		XewKHOYDfiKY+iIuWv31bGBTEzA=
+		VbSOPzj+7HJCQ1Fj3bM9ARVABYs=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		pReF0loXxtJbbA2VTRzefDk7IEM=
+		XAyQtDl8xLt5epYHj3couxFGxWk=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		XewKHOYDfiKY+iIuWv31bGBTEzA=
+		VbSOPzj+7HJCQ1Fj3bM9ARVABYs=
 		</data>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4rzDv6A9kmr5Cec/pHhb7Q0sW5M=
+		wEAiZGn1CQKezUGeTyFQ+I2hjVM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -71,14 +71,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Gg8KoEHZ7EFdiQpJUI9D4yMAwkhJgKHDSnRvWa0m0S8=
+			J2LV7o1D5O5wCFy/R794rqgSeUPoU4igc/YAzZnJrLc=
 			</data>
 		</dict>
 		<key>Headers/VmaxCarouselHelper-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vGkAeNb/Osjf0/67dbohrVcLYBFeWel5Lm7kFMgdpkU=
+			HZ2Daz3IWvYdvONY0N4ja4jcCd6kElAaybZcslthV+8=
 			</data>
 		</dict>
 		<key>Headers/VmaxCarouselHelper.h</key>
@@ -92,70 +92,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JPqtRhS85hEJ5NnCcKB5l6VpOJLpX9yaShhy+1X7gUQ=
+			04ochOLAIMsOQO47AviT41SHjdgWVDgpwmRjU2GOinY=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			URQh0v34PZEiF15WG3NpXqqTkVcCCe0fMMUpblqzmMM=
+			YxlQcPdCX9QcAM75+DDH2B+txO5f7CtrOI0s/dEo0Ps=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RBECzvQqyx3KCSuLtfE0X27RsmKKXTmDK/pY/bTLw2M=
+			SbljGDjpaRf5rj15P5oC+R1POF8MdLzzOAQ1WM0Eq2g=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			URQh0v34PZEiF15WG3NpXqqTkVcCCe0fMMUpblqzmMM=
+			YxlQcPdCX9QcAM75+DDH2B+txO5f7CtrOI0s/dEo0Ps=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kj3Zdsr99LRVvt7o2KbWCTd7/Ih2DlpYvw07TSdlmB4=
+			vTBxlfod0eiOyiovq/5Tr/7QjQGfq0ljhKybtdlG97A=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JPqtRhS85hEJ5NnCcKB5l6VpOJLpX9yaShhy+1X7gUQ=
+			04ochOLAIMsOQO47AviT41SHjdgWVDgpwmRjU2GOinY=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+qwgYTRKQPE0qFWARu5FBTdSimratZAM+sPlkiY8hdw=
+			eLo4YucKZA+nzAbV2nWm18Ao48M7l5cLO5o2fEIRw4s=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ecUbdYgCYZ0oWG80nc3izRP50ML5SJ0UGEhnsn4g6es=
+			b8GNY6XpbirwrtTA3p/msKr43PyffFedN7lnOvJwwjk=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+qwgYTRKQPE0qFWARu5FBTdSimratZAM+sPlkiY8hdw=
+			eLo4YucKZA+nzAbV2nWm18Ao48M7l5cLO5o2fEIRw4s=
 			</data>
 		</dict>
 		<key>Modules/VmaxCarouselHelper.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kt7u8itMc3pnJjr7WZI/JXssuqMEGk5QpcaHOx1fWWc=
+			JczVGaQkvqRujbtqOiooPMq3CgXsdD10lE5S4FfLFoI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
