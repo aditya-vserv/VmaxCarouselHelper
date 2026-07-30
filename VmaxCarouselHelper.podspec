@@ -1,7 +1,7 @@
 Pod::Spec.new do |spec|
 
   spec.name = "VmaxCarouselHelper"
-  spec.version = "1.0.1"
+  spec.version = "1.0.2"
   spec.summary = "VmaxCarouselHelper allows the publishers to display carousel ads"
   spec.description = "VmaxCarouselHelper allows the publishers to display horizontally scrollable carousel ads."
   spec.homepage = "https://www.vmax.com"
